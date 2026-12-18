@@ -314,7 +314,7 @@ const Index = () => {
             As coisas boas não terminam aqui!
           </h2>
           <p className="text-center text-sm md:text-lg text-muted-foreground mb-6 md:mb-12 max-w-2xl mx-auto px-2">
-            Ao acessar o Guia Hoje, você receberá +6 bônus EXCLUSIVOS que multiplicam sua liberdade à mesa, sem pagar nem um centavo a mais!
+            O plano Premium inclui seis bônus para complementar o receituário.
           </p>
           
           <Suspense fallback={null}>
@@ -345,27 +345,17 @@ const Index = () => {
       </section>
 
       {/* Second CTA Section */}
-      <section id="oferta" className="py-10 px-1 md:py-24 md:px-1 bg-section-alt">
+      <section id="oferta" className="bg-gradient-hero px-2 py-12 text-hero-foreground md:py-20">
         <div className="container max-w-4xl mx-auto text-center">
-          <h2 className="text-lg sm:text-xl md:text-3xl font-heading font-bold text-foreground mb-4 md:mb-8">
-            Transforme sua alimentação com Receitas sem Açúcar, Glúten e Laticínios + 6 Bônus Exclusivos com 97% de Desconto somente HOJE!
+          <h2 className="mb-3 font-heading text-2xl font-black md:text-4xl">
+            Escolha seu plano Sabor Sem Medo
           </h2>
-          
-          <div className="mb-6 md:mb-8">
-            <img 
-              src={heroProduct} 
-              alt="Receituário Completo para Diabéticos" 
-              className="w-full max-w-2xl mx-auto h-auto object-contain"
-              loading="lazy"
-              decoding="async"
-            />
-          </div>
-          
+          <p className="mb-7 text-sm md:mb-9 md:text-base">
+            Compare o receituário Básico com a edição Premium, que inclui seis bônus.
+          </p>
           <Suspense fallback={null}>
-            <PriceBox showFeatures />
+            <PriceBox />
           </Suspense>
-
-          
         </div>
       </section>
 
@@ -413,38 +403,6 @@ const Index = () => {
         </div>
       </section>
 
-      {/* Final CTA Section */}
-      <section className="py-10 px-1 md:py-24 md:px-1 bg-gradient-hero text-hero-foreground">
-        <div className="container max-w-4xl mx-auto text-center">
-          <h2 className="text-xl sm:text-2xl md:text-4xl font-heading font-bold mb-3 md:mb-4 px-2">
-            OFERTA POR TEMPO LIMITADO SOMENTE HOJE!
-          </h2>
-          <p className="text-sm md:text-lg mb-4 md:mb-8 opacity-95 px-2">
-            Você está a um passo de acessar o receituário que vai transformar sua saúde e 
-            fazer você aproveitar cada refeição enquanto mantém sua glicose estável e controlada!
-          </p>
-          
-          <div className="bg-card text-foreground rounded-xl md:rounded-2xl p-4 md:p-8">
-            <h3 className="text-base sm:text-lg md:text-2xl font-heading font-bold mb-4 md:mb-6">
-              Transforme sua alimentação com Receitas sem Açúcar, Glúten e Laticínios para Diabéticos + 6 Bônus Exclusivos com 97% de Desconto somente HOJE!
-            </h3>
-            
-            <div className="mb-4 md:mb-6">
-              <img 
-                src={heroProduct} 
-                alt="Receituário Completo para Diabéticos" 
-                className="w-full max-w-md mx-auto h-auto object-contain"
-              />
-            </div>
-            
-            <Suspense fallback={null}>
-              <PriceBox showTimer={false} />
-            </Suspense>
-          
-          </div>
-        </div>
-      </section>
-
       {/* FAQ Section */}
       <section className="py-10 px-1 md:py-24 md:px-1">
         <div className="container max-w-4xl mx-auto">
@@ -464,17 +422,9 @@ const Index = () => {
           <p className="text-base md:text-lg font-bold text-foreground mb-3 md:mb-4">
             Sua mudança começa hoje, fácil, rápida e sem riscos
           </p>
-          <div className="mb-3 md:mb-4">
-            <p className="text-muted-foreground line-through text-sm md:text-base">VALOR SEM DESCONTO: R$330,00</p>
-            <p className="text-3xl md:text-4xl font-heading font-black text-primary">R$19,90</p>
-            <p className="text-xs md:text-sm text-muted-foreground">UM ÚNICO PAGAMENTO</p>
-          </div>
-          <CTAButton href="https://www.ggcheckout.com/checkout/v4/zewNiemhu4hGPKtJ01pm">
-            Quero Acesso Imediato!
+          <CTAButton href="#oferta" className="inline-block">
+            Ver os planos
           </CTAButton>
-          <p className="text-urgency font-bold mt-3 md:mt-4 text-sm md:text-base">
-            SOMENTE HOJE! ÚLTIMAS 7 UNIDADES DISPONÍVEIS
-          </p>
         </div>
       </section>
 
