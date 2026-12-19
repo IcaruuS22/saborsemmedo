@@ -35,13 +35,24 @@
       fbq('track', 'PageView');
     </script>
     <!-- End Meta Pixel Code -->
+
+    <!-- Google Tag Manager -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MQL7G5ZR"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+    <!-- End Google Tag Manager -->
   </head>
 
   <body>
     <div id="root"></div>
-    <noscript><img height="1" width="1" style="display:none"
-      src="https://www.facebook.com/tr?id=851293484396043&ev=PageView&noscript=1"
-    /></noscript>
+    <noscript>
+      <img height="1" width="1" style="display:none"
+        src="https://www.facebook.com/tr?id=851293484396043&ev=PageView&noscript=1"
+      />
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
